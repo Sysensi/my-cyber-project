@@ -12,7 +12,7 @@ nav {
 
 nav .nav-link:hover,
 nav .nav-link:focus,
-nav .nav-link.active {
+nav .nav-link.nav-link.active {
     color: #00ff37;
 }
 
